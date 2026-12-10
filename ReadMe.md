@@ -255,7 +255,6 @@ A personal AI assistant that brings useful tools and everyday productivity featu
 </tr>
 </table>
 
-
 <div align="center">
 
 ### Thanks for stopping by! 🌷
