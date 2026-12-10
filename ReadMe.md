@@ -1,14 +1,267 @@
-# 💫 About Me:
-✨ Hey, I'm Drashti Jain! 🌷<br><br>👋 I'm a final-year Information Technology engineering student, a curious learner, and someone who loves exploring ideas and turning them into something real.I've always enjoyed figuring things out, trying new things, and exploring possibilities beyond what I already know. I don't believe in sticking to just one area when there's so much more to discover.I enjoy building things that solve real problems, whether it's a web application, a mobile app, or something that makes everyday tasks easier.<br><br>🌱 A little about what I've worked with:<br><br>React • Next.js • JavaScript • Python • Java • Node.js • Flutter • SQL • PHP • HTML • CSS<br><br>Some projects I've put my time into:<br><br>- 🌾 **KisanSarthi** – An AI and IoT-based smart farming advisory system.<br>- 🐾 **ResQConnect** – A platform focused on helping injured, abandoned and trapped animals.<br>- 🤖 **J.A.R.V.I.S** – My own personal AI assistant project.<br><br>I've also explored WordPress, Elementor, workflow automation and building solutions for real-world requirements.<br><br>🔍 **Currently exploring:** Full-stack development, AI applications, new technologies and different ways to turn ideas into meaningful projects.<br><br>A few things that describe me:<br>- Curious about how things work and why they work that way.<br>- I enjoy learning by experimenting rather than just following tutorials.<br>- Not afraid of making mistakes, starting over or trying something unfamiliar.<br>- Always finding something new to learn or work on.<br><br>💡 I enjoy the entire process — from a random idea and a messy first attempt to those little moments when everything finally falls into place.<br><br>I don't have everything figured out, and that's probably the best part. There's always something more to learn, something new to create, and another version of myself to grow into.<br><br>"Turning ideas into reality, learning through experience, and growing with every opportunity." ✨
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:1D4ED8,100:06B6D4&height=210&section=header&text=DRASHTI%20JAIN&fontSize=52&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Curiosity%20in%20mind.%20Ideas%20in%20motion.&descSize=16&descAlignY=60" width="100%" alt="Drashti Jain"/>
+
+### · IT Engineer · Software Developer · AI & Innovation
+
+*Exploring ideas, building things, and figuring out how they work.*
+
+📍 **Mumbai, India**
+
+<br/>
+
+<a href="https://github.com/drashtijain6"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://linkedin.com/in/drashti-jain16"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://instagram.com/drashtijain6"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="mailto:drashtijain808@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+</div>
+
+<br/>
+
+---
+
+## 💫 A Little About Me
+
+I'm a final-year Information Technology engineering student who enjoys exploring ideas and turning them into something real.
+
+I've always liked figuring things out, trying unfamiliar things, and discovering what can be done with technology. I don't really like limiting myself to one area when there's so much more to explore.
+
+I enjoy building things that solve real problems — whether that's a web application, a mobile app, an AI-based project, or a tool that makes everyday tasks easier.
+
+I also like understanding how different technologies work together. For me, the interesting part isn't just getting something to work; it's experimenting, solving the problems along the way, and seeing an idea gradually take shape.✨
+
+---
+
+## 🚀 Projects I've Built
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌾 KisanSarthi
+**AI-Powered Smart Farming Advisory System**
+
+Brings machine learning and farming information together for better decisions.
+
+🌱 Crop recommendation · 🧪 Fertilizer recommendation · 🤖 ML-based predictions · 📱 Mobile advisory experience
+
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🐾 ResQConnect
+**Animal Rescue & Coordination Platform**
+
+Helps people report injured, trapped, and abandoned animals and coordinate rescue.
+
+🚨 Rescue reporting · 🌐 User-facing web app · 🗄️ Backend & database · 📍 Exploring location-based coordination · ⚡ Exploring real-time communication
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white" alt="Sequelize"/>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🤖 J.A.R.V.I.S.
+**Just A Rather Very Intelligent System**
+
+A personal AI assistant that brings useful tools and everyday productivity features into one place.
+
+**In progress:** 🎙️ Voice assistance · 📅 Personal scheduling · 💬 Chat history & research · 🖥️ Interactive interface
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/Fabric.js-7B68EE?style=flat-square" alt="Fabric.js"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🌱 Currently Exploring
+
+<table>
+<tr>
+<td align="center" width="25%">
+
+🧱<br/>**Full-stack Development**<br/>Frontend, backend, APIs, databases
+
+</td>
+<td align="center" width="25%">
+
+🧠<br/>**Artificial Intelligence**<br/>Practical AI in real apps
+
+</td>
+<td align="center" width="25%">
+
+🧼<br/>**Cleaner Code**<br/>Better structure, better solutions
+
+</td>
+<td align="center" width="25%">
+
+🔭<br/>**New Tools**<br/>Automation and new tech
+
+</td>
+</tr>
+</table>
+
+---
+
+## ✨ A Few Things That Describe Me
+
+<table>
+<tr>
+<td align="center" width="20%">
+
+🔎<br/>**Curious**<br/>I like knowing how things work
+
+</td>
+<td align="center" width="20%">
+
+🧩<br/>**Hands-on**<br/>I learn by building
+
+</td>
+<td align="center" width="20%">
+
+🌱<br/>**Explorer**<br/>I try things beyond what I know
+
+</td>
+<td align="center" width="20%">
+
+🔄<br/>**Not afraid to restart**<br/>Mistakes are part of it
+
+</td>
+<td align="center" width="20%">
+
+💡<br/>**Ideas first**<br/>One idea can become a project
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+
+### 💭 A Thought I Believe In
+
+> I don't have everything figured out, and that's probably the best part. There's always something more to learn, something new to create, and another version of myself to grow into.
+
+**Turning ideas into reality, learning through experience, and growing with every opportunity.** ✨
+
+</div>
+
+---
+
+## 💻 Technologies I've Used
+
+<div align="center">
+
+### PROGRAMMING LANGUAGES
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+
+### FRONTEND & MOBILE
+
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+
+### BACKEND & DATABASES
+
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+
+### AI, DATA & AUTOMATION
+
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white" alt="Power Automate"/>
+<img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress"/>
+
+### TOOLS & DESIGN
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva"/>
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=drashtijain6&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=F78166&currStreakLabel=58A6FF" width="70%" alt="GitHub contribution streak"/>
+
+<br/><br/>
+
+</div>
+
+<table>
+<tr>
+<td width="60%" valign="middle" align="center">
+
+### 📈 Contribution Activity
+
+<img src="./assets/activity-graph.svg" width="100%" alt="Contribution activity graph"/>
+
+</td>
+<td width="40%" valign="middle" align="center">
+
+### 💻 Most Used Technologies
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+
+</td>
+</tr>
+</table>
 
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/drashtijain16) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/drashtijain6) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/drashti-jain16) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:drashtijain808@gmail.com) 
+<div align="center">
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=plastic&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=plastic&logo=kotlin&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=plastic&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=plastic&logo=r&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=plastic&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=plastic&logo=angularjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=plastic&logo=Flutter&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=plastic&logo=javafx&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=plastic&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=plastic&logo=redux&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=plastic&logo=socket.io&badgeColor=010101) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=plastic&logo=spring&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=plastic&logo=streamlit&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=plastic&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=plastic&logo=WordPress&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=plastic&logo=jenkins&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=plastic&logo=apache-tomcat&logoColor=black) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=plastic&logo=mariadb&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=plastic&logo=firefox&logoColor=#FF7139) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=plastic&logo=powerbi&logoColor=black) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=plastic&logo=Raspberry-Pi) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=plastic&logo=Twilio&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=plastic&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://streak-stats.demolab.com/?user=drashtijain6&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=drashtijain6&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### Thanks for stopping by! 🌷
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+*There's always another idea waiting to be explored.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:101827&height=100&section=footer" width="100%" alt="Footer"/>
+
+</div>
